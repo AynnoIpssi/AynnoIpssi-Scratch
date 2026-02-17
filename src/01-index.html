@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Projet</title>
+    <link rel="stylesheet" href="01-style/01.main.css">
+    <script type="module" src="02-main.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <section class="main-container">
+            
+            <section class="left-part">
+                <section class="part" id="component">
+                    <h1>Components :</h1>
+                    <section class="component-content">
+                        <section class="categorie">
+                            <div class="categorie-element" id="moove">
+                                <img class="icon-categorie" src="02-assets/02-icons/Ellipse 1.png">
+                                <p class="text-categorie">Mouvement</p>
+                            </div>
+                            
+                            <div class="categorie-element" id="control">
+                                <img class="icon-categorie" src="02-assets/02-icons/Ellipse 2.png">
+                                <p class="text-categorie">Controls</p>
+                            </div>
+
+                            <div class="categorie-element" id="event">
+                                <img class="icon-categorie" src="02-assets/02-icons/Ellipse 3.png">
+                                <p class="text-categorie">Events</p>
+                            </div>
+
+                            <div class="categorie-element" id="operator">
+                                <img class="icon-categorie" src="02-assets/02-icons/Ellipse 4.png">
+                                <p class="text-categorie">Operators</p>
+                            </div>
+
+                            <div class="categorie-element" id="variable">
+                                <img class="icon-categorie" src="02-assets/02-icons/Ellipse 5.png">
+                                <p class="text-categorie">Variables</p>
+                            </div>
+                        </section>
+
+                        <section class="block-panel">
+                            <img class="expand-arrow" src="02-assets/02-icons/expand-arrows.png" alt="expand">
+                            
+
+                            <!--Block Actions :-->
+                            <div draggable="true" class="block block-action" data-categorie="mouvement">
+                                <p class="block-text">Mouvement</p>
+                            </div>
+
+                            <div draggable="true" class="block block-action" data-categorie="mouvement">
+                                <p class="block-text">Mouvement</p>
+                            </div>
+
+                            <div draggable="true" class="block block-action" data-categorie="mouvement">
+                                <p class="block-text">Mouvement</p>
+                            </div>
+
+                            <div draggable="true" class="block block-action" data-categorie="mouvement">
+                                <p class="block-text">Mouvement</p>
+                            </div>
+
+
+                            <!--Block Controls-->
+                            <div class="block block-control block-control-wrapper" draggable="true">
+
+                                <div class="block-control-head">
+
+                                    <p class="block-text">If</p>
+
+                                    <div class="block-control-head-dropzone">
+
+                                    </div>
+
+                                </div>
+
+                                <div class="block-control-content">
+                                
+                                    <div class="block-control-drop-zone">
+
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!--Block Event-->
+
+                            <!--Block Operateurs-->
+                            <div  draggable="true" class="block block-operator">
+                                <p>test</p>
+                            </div>
+
+                            <div draggable="true" class="block block-operator" id="addition">
+                                <div class="block-operator-drop-zone"></div>
+                                <p>+</p>
+                                <div class="block-operator-drop-zone"></div>
+                            </div>
+
+                            <!--Block Variable-->
+                            <button class="block block-variable" id="create-variable">Create a Variable</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="part" id="assemble">
+                    <h1 class="title">Assemble :</h1>
+                    <section class="board">
+                        <div class="item-test"></div>
+                    </section>
+                </section>
+
+                <!--En test
+                
+                <div class="popup">
+                    <h2 class="popup-title">Creez votre variable</h2>
+                    <input type="text", placeholder="Nom de variable">
+                    <div class="popup-button">
+                        <button class="create-var-button">Create</button>
+                        <button class="exit-popup-button">Exit</button>
+                    </div>
+                </div>
+                
+                -->
+            </section>
+
+            <section class="right-part">
+                <section class="part" id="preview">
+                    <h1 class="Preview">Preview :</h1>
+                    <section class="board-affich">
+                    
+                    </section>
+                </section>
+            </section>
+
+        </section>
+    </main>
+</body>
+
+</html>

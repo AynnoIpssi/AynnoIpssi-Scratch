@@ -1,0 +1,93 @@
+.block-text{
+    color: #fff;
+}
+
+.block-action{
+    height: 60px;
+    width: 180px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+}
+
+.block-action{
+    opacity: 1;
+}
+
+.block-operator{
+    height: 30px;
+    width: 100px;
+    border-radius: 5px;
+    background-color: #417738;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.block-operator-drop-zone{
+    width: 30px;
+    height: 20px;
+    background-color: #fff;
+}
+
+#create-variable{
+    height: 60px;
+    width: 180px;
+    background-color: #cb2222;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.block-control-content{
+    width: 240px;
+    height: 120px;
+    background-color: #ff8914;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    transition: max-height 0.5s ease-in-out;
+}
+
+.block-control-drop-zone{
+    width: 220px;
+    height: 80px;
+    background-color: #fff;
+}
+.block-action{
+    height: 80px;
+    width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1656ce;
+}
+
+.block-control-head{
+    width: 240px;
+    height: 40px;
+    background-color: #ff8914;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+}
+
+.block-control-head-dropzone{
+    width: 100px;
+    height: 30px;
+    background-color: #ffffff;
+}
+
+.block-control-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    height: 140px;
+}
